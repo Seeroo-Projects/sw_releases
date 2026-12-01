@@ -1,13 +1,13 @@
 {
   "environment": "dev",
-  "versionCode": 2000345,
-  "versionName": "dev_1.6.33",
-  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/dev_gramob-driver_v1.6.33/dev_gramob-driver_v1.6.33.apk",
-  "sizeBytes": 47223607,
-  "sha256": "e576a8c916400cfe43581091f3a541709002a527827c44a66757b93c7caff0c1",
+  "versionCode": 2000353,
+  "versionName": "dev_1.6.41",
+  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/dev_gramob-driver_v1.6.41/dev_gramob-driver_v1.6.41.apk",
+  "sizeBytes": 47226523,
+  "sha256": "9e478eea51fab1f3c129861290147a2336a1d0f41bff60a9589e554ba77ce968",
   "signerSha256": "ab7fbf61cd482dffe3593c94efb2debe3e45d67021f4ebc2e0f8a85a916629b1",
   "mandatory": false,
-  "notes": "• Smart Stand: daily queue reset set by the admin, clearer Queue rules screen, and plainer move-up buttons (CP1.6.64, AD1.6.33, ID1.6.31)\n• Names up to 400 characters, never cut short: longer is a 400 with a clear message, in the API, the apps and the console (AD1.6.32, AC1.6.22, ID1.6.30, IC1.6.27, WS1.6.55, CP1.6.60)\n• B16: a submitted vehicle's details are locked until the reviewer sends them back, in the API and the driver apps (AD1.6.31, ID1.6.29, WS1.6.54, CP1.6.59)\n• SS B5: a passenger cancel soon after confirming gives the Smart Stand driver their queue place back (AD1.6.30, ID1.6.28, WS1.6.52, CP1.6.57)\n• PH2-02: a vehicle number is unique across every vehicle, the driver's own included (AD1.6.29, ID1.6.27, WS1.6.51, CP1.6.56)\n• X8: second-device sign-in gives up the Smart Stand place, and says so (AD1.6.28, ID1.6.26, IC1.6.25, WS1.6.50, CP1.6.55)\n• Malayalam text: taller lines everywhere, Smart Stand request fits (AD1.6.27, AC1.6.20)\n• Smart Stand: STAND_JOIN push on entering the stand (AD1.6.26)",
-  "commit": "cdc1f2336ca17c431f939c19e19c8642456ec3dd",
-  "publishedAt": "2026-11-27T08:57:16Z"
+  "notes": "• Driver Requests sheet: \"Start ride\" unlocks by itself at the start time, sheet open, with one timer (no ticking clock), and is worked out again on coming back from the background (D6) (AD1.6.41 · ID1.6.39)\n• Driver scheduled rides: \"Can't make it\" asks before releasing (D3); a request that went to normal dispatch or another driver closes at once on the old driver's phone and a refused Accept drops it (D4); offline drivers (switched off, or phone no longer reporting) are never sent a scheduled request (AD1.6.40 · ID1.6.38)\n• Driver scheduled requests queue up: a new request never replaces the popup on screen (or a half-typed fare); all pending requests come up in arrival order, leave only when answered, cancelled, closed or no longer open, and come back after reopening the app. API: a passenger's ask by name is listed under the driver's \"needs response\", not as their own offer (AD1.6.39 · ID1.6.37)\n• Driver scheduled rides: Accept, Decline and \"Can't make it\" change nothing until the server confirms; a failure keeps the sheet/dialog, the ringing request and the pickup reminder, shows the reason and can be retried (AD1.6.38 · ID1.6.36)\n• Smart Stand: pill says Reject or No answer, outside timer runs with Leave alert Off, \"Answer within\" from the admin time (AD1.6.37 · ID1.6.35 · WS1.6.63 · CP1.6.69)\n• Driver told when the passenger cancels a request; passenger asked before Cancel request (AD1.6.36 · ID1.6.34 · AC1.6.29 · IC1.6.35 · PW1.0.20)\n• Driver Smart Stand: card no longer cut off, no ring over the fare screen after Accept (AD1.6.35 · ID1.6.33)\n• Drop name for drivers, Smart Stand text on missed signal (AD1.6.34 · AC1.6.28 · ID1.6.32 · IC1.6.34 · PW1.0.19 · WS1.6.62 · CP1.6.68)",
+  "commit": "0da07e1c8cba20bdb8b511d53c15863b18be5e4c",
+  "publishedAt": "2026-12-01T07:30:15Z"
 }
