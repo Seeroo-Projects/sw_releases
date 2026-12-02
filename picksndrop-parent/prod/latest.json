@@ -1,12 +1,12 @@
 {
   "environment": "prod",
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-parent_v1.0.2/picksndrop-parent_v1.0.2.apk",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-parent_v1.0.4/picksndrop-parent_v1.0.4.apk",
   "sizeBytes": 55206859,
-  "sha256": "a739eee13aef61da16d609d377b8880bf6b3f1405faebcaabab5a473a9a1e703",
+  "sha256": "cbe7b12bc65a23e6dae39651828420a0293503f69d1f2d18a72fb78cb405874d",
   "signerSha256": "4dc6ff3f77de5a5ab6a11c5d913028f75871a53952c5ba156c91ccc88913cfdf",
   "mandatory": false,
-  "commit": "dde7d4ff628467fbca53aba22c9faa9aba3d529d",
-  "publishedAt": "2026-11-24T06:00:16Z"
+  "commit": "ef5b15267336e9531d42c8b81929aedf2eef767e",
+  "publishedAt": "2026-12-02T12:31:33Z"
 }
