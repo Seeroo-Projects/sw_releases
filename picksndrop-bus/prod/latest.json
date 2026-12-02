@@ -1,12 +1,12 @@
 {
   "environment": "prod",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-bus_v1.0.0/picksndrop-bus_v1.0.0.apk",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-bus_v1.0.2/picksndrop-bus_v1.0.2.apk",
   "sizeBytes": 53418853,
-  "sha256": "f7e4f30e9e8f53a2f07cfabf1ecbb509d06756c4e5b18179142fdf510fb3ec17",
+  "sha256": "220b371871903f12a6c0717cfc94045b7b2e2994a59cf76e9b412c68e801d780",
   "signerSha256": "8b27b01dd83759949db1c84b312998b6927081313b735db8ccc6286ff92ef7e5",
   "mandatory": false,
-  "commit": "1b126d8d1073e9f58200652772c6a7254d6aa493",
-  "publishedAt": "2026-12-02T08:35:57Z"
+  "commit": "ef5b15267336e9531d42c8b81929aedf2eef767e",
+  "publishedAt": "2026-12-02T12:25:42Z"
 }
