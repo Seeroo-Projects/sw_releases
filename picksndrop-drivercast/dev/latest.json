@@ -1,12 +1,12 @@
 {
   "environment": "dev",
-  "versionCode": 67,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-drivercast-dev_v1.0.0/picksndrop-drivercast-dev_v1.0.0.apk",
-  "sizeBytes": 3437096,
-  "sha256": "2731e57e8238ce15fc2d7092bb4d0ca7a967cc0905dbbbc22096892b9f82b63a",
+  "versionCode": 68,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-drivercast-dev_v1.0.1/picksndrop-drivercast-dev_v1.0.1.apk",
+  "sizeBytes": 3191591,
+  "sha256": "25713ee859dea3e77aabc2d7f66aeeb7d5091eb93ae6da4662b155d5e1fc241c",
   "signerSha256": "dab9638e807377b8f7ade6cb574aabfc19b65383df117221fb94af0eb576ec61",
   "mandatory": false,
-  "commit": "47957b0749046542fab7a821c4e342b07105d2d3",
-  "publishedAt": "2026-12-15T05:36:00Z"
+  "commit": "337bed6cd4b12514e8cf640d6f5e3508574da7bb",
+  "publishedAt": "2026-12-15T07:10:23Z"
 }
