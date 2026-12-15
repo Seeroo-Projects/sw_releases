@@ -1,0 +1,12 @@
+{
+  "environment": "test",
+  "versionCode": 68,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-drivercast-test_v1.0.1/picksndrop-drivercast-test_v1.0.1.apk",
+  "sizeBytes": 3191591,
+  "sha256": "1b56feac942d395d58b380becd6a70b706d894f22749ef9dc18d25b2f533cb8d",
+  "signerSha256": "dab9638e807377b8f7ade6cb574aabfc19b65383df117221fb94af0eb576ec61",
+  "mandatory": false,
+  "commit": "f6c5402b1915afad117f1b6c816e67573ce0161c",
+  "publishedAt": "2026-12-15T09:05:12Z"
+}
