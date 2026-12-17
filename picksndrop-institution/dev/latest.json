@@ -1,12 +1,12 @@
 {
   "environment": "dev",
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/Seeroo-Projects/sw_releases/releases/download/picksndrop-institution-dev_v1.0.0/picksndrop-institution-dev_v1.0.0.apk",
   "sizeBytes": 2720824,
-  "sha256": "70c98d2af7ed63e0d5a252f7f0e6aa271f33260be8c96a0f460ac46ad23fb512",
+  "sha256": "dfb4891c1b044e5591f3267e7f85f49b4eae8106a8a8b5f3564a9bfeb68f5c7e",
   "signerSha256": "b3062de27b422ba04e9483902f82beb6859d210f791b8a22c78986b935c90732",
   "mandatory": false,
-  "commit": "c73822ed78f354105e2843074975f41c69bef912",
-  "publishedAt": "2026-12-16T12:03:13Z"
+  "commit": "1271dcefc543d5c30b97c03e320e79e48f3b5d56",
+  "publishedAt": "2026-12-17T04:55:24Z"
 }
